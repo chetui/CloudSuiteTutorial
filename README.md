@@ -1,3 +1,5 @@
+
+
 CloudSuiteTutorial
 ==================
 
@@ -17,7 +19,7 @@ Notice the tutorials in this repo may be out of date if you are using the latest
 
 * [Data Serving Tutorial](https://github.com/chetui/CloudSuiteTutorial/tree/master/data_serving)
 
-* [Graph Analytics Tutorail](https://github.com/chetui/CloudSuiteTutorial/tree/master/graph_analytics)
+* [Graph Analytics Tutorial](https://github.com/chetui/CloudSuiteTutorial/tree/master/graph_analytics)
 
 * [Media Streaming Tutorail](https://github.com/chetui/CloudSuiteTutorial/tree/master/media_streaming)
 
@@ -27,4 +29,4 @@ Notice the tutorials in this repo may be out of date if you are using the latest
 
 * [Official HomePage](http://cloudsuite.ch/)  
 
-* [Official Source Code](https://github.com/parsa-epfl/cloudsuite)  
+* [Official Source Code](https://github.com/parsa-epfl/cloudsuite)
